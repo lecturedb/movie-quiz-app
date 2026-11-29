@@ -1,5 +1,5 @@
 import { createQuiz } from "./quiz.js";
-import { fetchQuizQuestions } from "./supabase.js";
+import { fetchQuizQuestions } from "./questions.js";
 import { createQuizView } from "./ui.js";
 
 const view = createQuizView();

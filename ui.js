@@ -94,7 +94,7 @@ export function createQuizView() {
     hudTime.textContent = "-";
     progressValue.style.width = "0%";
     questionNumber.textContent = "LOADING";
-    questionText.textContent = "Supabase에서 영화 퀴즈 데이터를 불러오고 있어요.";
+    questionText.textContent = "영화 퀴즈 데이터를 불러오고 있어요.";
     choicesContainer.replaceChildren();
   }
 
